@@ -190,6 +190,9 @@ export const ABOUT = {
     {
       label: "취약점 제보 · Microsoft (CVE)",
       items: [
+        { when: "ASP.NET Core", name: "CVE-2026-133302", desc: "", href: "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133302" },
+        { when: "ASP.NET Core", name: "CVE-2026-133299", desc: "", href: "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133299" },
+        { when: "ASP.NET Core", name: "CVE-2026-133297", desc: "", href: "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133297" },
         { when: "Visual Studio Code", name: "CVE-2026-121661", desc: "", href: "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-121661" },
         { when: "ASP.NET Core", name: "CVE-2026-118741", desc: "", href: "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118741" },
         { when: "ASP.NET Core", name: "CVE-2026-114150", desc: "", href: "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-114150" },
