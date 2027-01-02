@@ -221,7 +221,7 @@ export const ABOUT = {
       label: "취약점 제보 · 오픈소스 (CVE)",
       items: [
         { when: "mcpvault", name: "CVE-2026-57441", desc: "", href: "https://github.com/bitbonsai/mcpvault/security/advisories/GHSA-j99q-93c9-h869" },
-        { when: "browse-mcp", name: "CVE-2026-55557", desc: "", href: "https://github.com/That1Drifter/browse-mcp/security/advisories/GHSA-m9mq-7m7q-xc6p" },
+        { when: "browse-mcp", name: "CVE-2026-55557", desc: "", href: "https://github.com/advisories/GHSA-m9mq-7m7q-xc6p" },
         { when: "pdf-reader-mcp", name: "CVE-2026-62264", desc: "", href: "https://github.com/SylphxAI/pdf-reader-mcp/security/advisories/GHSA-q344-5v34-gm84" },
         { when: "mssql-mcp-core", name: "CVE-2026-63129", desc: "", href: "https://github.com/ConnorBritain/mssql-mcp-core/security/advisories/GHSA-2m9m-6cr5-9x25" },
         { when: "nginx-ui", name: "CVE-2026-84316", desc: "", href: "https://github.com/0xJacky/nginx-ui/security/advisories/GHSA-cf23-7qxj-xmhr" },
