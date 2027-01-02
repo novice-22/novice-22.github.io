@@ -69,6 +69,8 @@ export const CATEGORIES = [
       { slug: "cloud", name: "Cloud" },
     ],
   },
+  // 일상·회고 글 — 블로그 Pipeline DB의 "카테고리"를 Life 로 지정한다.
+  { slug: "life", name: "Life" },
 ];
 
 // 방문자 카운터 Worker 주소 (Cloudflare Workers)

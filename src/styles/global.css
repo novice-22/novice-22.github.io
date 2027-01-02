@@ -714,6 +714,10 @@ html[data-sidebar="collapsed"] .main { margin: 0 auto; }
 /* 노션 이미지 블록 — 가운데 정렬 + 아래 여백 확보 */
 .prose .notion-image { display: flex; justify-content: center; }
 .prose .notion-image img { display: block; height: auto; }
+/* 설명(캡션)이 달린 사진 — 설명을 사진 아래 가운데에, 세로로 긴 사진은 높이 제한 */
+.prose .notion-image.with-caption { flex-direction: column; align-items: center; }
+.prose .notion-image.with-caption img { max-height: 460px; }
+.prose .notion-image .notion-caption { margin-top: 8px; font-size: 13px; color: var(--text-faint); text-align: center; }
 /* 노션 토글 — 로더가 <details class="notion-toggle"><summary>…</summary> 로 변환.
    기본 삼각형을 없애고 사이드바·목차와 같은 › 화살표로 통일. */
 .prose details {
